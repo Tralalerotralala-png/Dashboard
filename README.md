@@ -37,3 +37,7 @@ La aplicación conserva el histograma y el gráfico de dispersión originales; l
 ## Aplicación web
 
 https://vehicles-dashboard-sprint7.onrender.com/
+
+## Support
+
+If you find my open-source tools and projects useful, you can support ongoing development on [Ko-fi](https://ko-fi.com/jukenews). Donations are completely optional and never required.
