@@ -17,9 +17,11 @@ El conjunto de datos utilizado es `vehicles_us.csv`. El proyecto se desarrolló 
 ## Ejecución local
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirements.lock
 streamlit run app.py
 ```
+
+To run the checks locally, install `requirements-dev.txt` and run `pytest`.
 
 Para reproducir el análisis exploratorio desde la raíz del proyecto:
 
