@@ -27,7 +27,11 @@ st.write('Explora el kilometraje y los precios de los vehículos usados en Estad
 
 @st.cache_data
 def read_data():
-    return load_data()
+    try:
+        return load_data()
+    except (FileNotFoundError, pd.errors.EmptyDataError):
+        st.error('No se encontró el archivo de datos vehicles_us.csv o está vacío. Por favor, verifique la instalación.')
+        st.stop()
 
 car_data = read_data()
 options = sorted(car_data['type'].dropna().unique())
